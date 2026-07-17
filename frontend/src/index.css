@@ -1,0 +1,158 @@
+:root {
+  --primary-navy: #1d3557;
+  --sky-blue: #00a8e8;
+  --electric-blue: #3a86ff;
+  --bg-light: #f8fafc;
+  --border-color: #e2e8f0;
+  --text-dark: #0f172a;
+  --text-muted: #64748b;
+}
+
+/* Global Layout Structure */
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+}
+
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Premium Tech Sidebar */
+.sidebar {
+  background: linear-gradient(180deg, var(--primary-navy) 0%, #112240 100%);
+  color: #ffffff;
+  width: 260px;
+  padding: 30px 20px;
+  box-shadow: 4px 0 15px rgba(29, 53, 87, 0.1);
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 20px;
+}
+
+.sidebar-logo-icon {
+  border: 2px solid var(--sky-blue);
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-item a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.sidebar-item.active a,
+.sidebar-item a:hover {
+  background-color: rgba(0, 168, 232, 0.15);
+  color: var(--sky-blue);
+}
+
+/* Main Dashboard Area */
+.main-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.dashboard-header {
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  color: var(--primary-navy);
+  margin: 0 0 5px 0;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.dashboard-header p {
+  color: var(--text-muted);
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Stats Grid Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(29, 53, 87, 0.03);
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--sky-blue);
+}
+
+.stat-title {
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-value {
+  color: var(--primary-navy);
+  font-size: 28px;
+  font-weight: 700;
+  margin: 10px 0 5px 0;
+}
+
+/* Clean Professional Data Table */
+.table-container {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(29, 53, 87, 0.05);
+  overflow: hidden;
+}
+
+.table-header-bar {
+  padding: 20px 24px;
+  border-bottom: 1px
+}

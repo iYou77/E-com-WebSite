@@ -1,0 +1,452 @@
+[
+  {
+    "prod_code": "417912-KB216/AR/TN",
+    "prod_name": "Dell Wired Keyboard - KB216",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 32.00,
+    "stock_qty": 10,
+    "spec_1": "Arabic (QWERTY)",
+    "spec_2": "Black"
+  },
+  {
+    "prod_code": "417910-KB216/TN",
+    "prod_name": "Dell Wired Keyboard - KB216",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 32.00,
+    "stock_qty": 10,
+    "spec_1": "French (AZERTY)",
+    "spec_2": "Black"
+  },
+  {
+    "prod_code": "417920-KB522/TN",
+    "prod_name": "Dell Business Multimedia Keyboard - KB522",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 73.00,
+    "stock_qty": 10,
+    "spec_1": "French Layout",
+    "spec_2": "Multimedia Keys"
+  },
+  {
+    "prod_code": "417915-MS116/TN",
+    "prod_name": "Dell Optical Mouse - MS116",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 21.50,
+    "stock_qty": 10,
+    "spec_1": "Black",
+    "spec_2": "RTL BOX"
+  },
+  {
+    "prod_code": "417923-WM126/TN",
+    "prod_name": "Dell Wireless Mouse - WM126",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 34.00,
+    "stock_qty": 10,
+    "spec_1": "Wireless 2.4GHz",
+    "spec_2": "Optical"
+  },
+  {
+    "prod_code": "417922-MS3320W/TN",
+    "prod_name": "Dell Mobile Wireless Mouse - MS3320W",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 59.00,
+    "stock_qty": 10,
+    "spec_1": "Wireless/Bluetooth",
+    "spec_2": "Black"
+  },
+  {
+    "prod_code": "417921-MS3320W/TN",
+    "prod_name": "Dell Mobile Wireless Mouse - MS3320W",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 55.00,
+    "stock_qty": 10,
+    "spec_1": "Wireless/Bluetooth",
+    "spec_2": "Ash Pink"
+  },
+  {
+    "prod_code": "090454-KM3322W",
+    "prod_name": "Dell Wireless Keyboard and Mouse - KM3322W",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 61.00,
+    "stock_qty": 10,
+    "spec_1": "Combo Pack",
+    "spec_2": "French (AZERTY)"
+  },
+  {
+    "prod_code": "417917-KM5221W/TN",
+    "prod_name": "Dell Pro Wireless Keyboard and Mouse - KM5221W",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 99.00,
+    "stock_qty": 10,
+    "spec_1": "Pro Combo Pack",
+    "spec_2": "French Layout"
+  },
+  {
+    "prod_code": "417932-BACKPACK/TN",
+    "prod_name": "Dell 14-16 EcoLoop Backpack CP3724",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 79.00,
+    "stock_qty": 10,
+    "spec_1": "Fits 14-16 inch",
+    "spec_2": "EcoLoop Series"
+  },
+  {
+    "prod_code": "855700-BACKPACK",
+    "prod_name": "Dell EcoLoop Urban Backpack 14-16 CP4523B",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 135.00,
+    "stock_qty": 10,
+    "spec_1": "Fits 14-16 inch",
+    "spec_2": "Urban Black"
+  },
+  {
+    "prod_code": "417928-BACKPACK/TN",
+    "prod_name": "Dell Pro 14-16 Plus EcoLoop Urban Backpack - CP5625G",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 120.00,
+    "stock_qty": 10,
+    "spec_1": "Fits 14-16 inch Plus",
+    "spec_2": "Urban Series"
+  },
+  {
+    "prod_code": "417934-BACKPACK/TN",
+    "prod_name": "Dell Pro 14-16 Plus EcoLoop Slim Backpack - CP5724S",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 150.00,
+    "stock_qty": 10,
+    "spec_1": "Slim Design",
+    "spec_2": "Fits 14-16 inch"
+  },
+  {
+    "prod_code": "417929-BACKPACK/TN",
+    "prod_name": "Dell Pro 14-16 Plus EcoLoop Backpack - CP5723",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 189.00,
+    "stock_qty": 10,
+    "spec_1": "Fits 14-16 inch Plus",
+    "spec_2": "Heavy Duty"
+  },
+  {
+    "prod_code": "417933-BACKPACK/TN",
+    "prod_name": "Alienware 16 Backpack AW5625P",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 245.00,
+    "stock_qty": 10,
+    "spec_1": "Gaming Series",
+    "spec_2": "Fits 16 inch"
+  },
+  {
+    "prod_code": "892273-BRIEFCASE",
+    "prod_name": "Dell 14-16 EcoLoop Briefcase - CC3624",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 54.00,
+    "stock_qty": 10,
+    "spec_1": "Briefcase Style",
+    "spec_2": "Fits 14-16 inch"
+  },
+  {
+    "prod_code": "417927-DOCK/TN",
+    "prod_name": "Dell Pro Dock - WD25Z 130W",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 649.00,
+    "stock_qty": 10,
+    "spec_1": "130W Power Delivery",
+    "spec_2": "USB-C Interface"
+  },
+  {
+    "prod_code": "417924-ADAPTER/TN",
+    "prod_name": "Dell 65W USB-C AC Adapter",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 95.00,
+    "stock_qty": 10,
+    "spec_1": "65W Type-C",
+    "spec_2": "Europe Power Cord"
+  },
+  {
+    "prod_code": "417925-ADAPTER/TN",
+    "prod_name": "Dell 65W 7.4mm AC Adapter",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 90.00,
+    "stock_qty": 10,
+    "spec_1": "65W Barrel 7.4mm",
+    "spec_2": "Europe Power Cord"
+  },
+  {
+    "prod_code": "GX40Q17226/TN",
+    "prod_name": "Lenovo 15.6” Laptop Casual Backpack B210",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 40.00,
+    "stock_qty": 10,
+    "spec_1": "Fits 15.6 inch",
+    "spec_2": "Blue - ROW"
+  },
+  {
+    "prod_code": "GX40Q75215/TN",
+    "prod_name": "Lenovo 15.6” Laptop Everyday Backpack B515",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 75.00,
+    "stock_qty": 10,
+    "spec_1": "Fits 15.6 inch",
+    "spec_2": "Black - ROW"
+  },
+  {
+    "prod_code": "GX40Q75216/TN",
+    "prod_name": "Lenovo 15.6” Laptop Everyday Backpack B515",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 75.00,
+    "stock_qty": 10,
+    "spec_1": "Fits 15.6 inch",
+    "spec_2": "Blue - ROW"
+  },
+  {
+    "prod_code": "GX40Q75217/TN",
+    "prod_name": "Lenovo 15.6” Laptop Everyday Backpack B515",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 75.00,
+    "stock_qty": 10,
+    "spec_1": "Fits 15.6 inch",
+    "spec_2": "Gray - ROW"
+  },
+  {
+    "prod_code": "GX40Z50941/TN",
+    "prod_name": "Lenovo 14-inch Laptop Urban Sleeve Case",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 60.00,
+    "stock_qty": 10,
+    "spec_1": "Sleeve Style",
+    "spec_2": "Fits 14 inch"
+  },
+  {
+    "prod_code": "GX40Z50942/TN",
+    "prod_name": "Lenovo 15.6-inch Laptop Urban Sleeve Case",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 74.00,
+    "stock_qty": 10,
+    "spec_1": "Sleeve Style",
+    "spec_2": "Fits 15.6 inch"
+  },
+  {
+    "prod_code": "GX41H70101/TN",
+    "prod_name": "Lenovo IdeaPad Gaming Modern Backpack",
+    "cat_code": "BAG",
+    "cat_name": "Bags & Sleeves",
+    "price": 90.00,
+    "stock_qty": 10,
+    "spec_1": "Gaming Series",
+    "spec_2": "Black"
+  },
+  {
+    "prod_code": "GY51D20875/TN",
+    "prod_name": "Lenovo 400 USB-C Compact Wired Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 21.00,
+    "stock_qty": 10,
+    "spec_1": "Wired USB-C",
+    "spec_2": "Compact Size"
+  },
+  {
+    "prod_code": "GY51D20876/TN",
+    "prod_name": "Lenovo 540 USB-C Compact Wired Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 21.00,
+    "stock_qty": 10,
+    "spec_1": "Wired USB-C",
+    "spec_2": "Storm Grey"
+  },
+  {
+    "prod_code": "GY51D20878/TN",
+    "prod_name": "Lenovo 540 USB-C Compact Wired Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 21.00,
+    "stock_qty": 10,
+    "spec_1": "Wired USB-C",
+    "spec_2": "Abyss Blue"
+  },
+  {
+    "prod_code": "GY51D20879/TN",
+    "prod_name": "Lenovo 540 USB-C Wired Compact Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 21.00,
+    "stock_qty": 10,
+    "spec_1": "Wired USB-C",
+    "spec_2": "Sand"
+  },
+  {
+    "prod_code": "GY50Z18990/TN",
+    "prod_name": "Lenovo 530 Wireless Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 33.00,
+    "stock_qty": 10,
+    "spec_1": "Cherry Red",
+    "spec_2": "Battery Included"
+  },
+  {
+    "prod_code": "GY51M74265/TN",
+    "prod_name": "Lenovo M210 RGB Gaming Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 45.00,
+    "stock_qty": 10,
+    "spec_1": "RGB Backlight",
+    "spec_2": "Gaming Wired"
+  },
+  {
+    "prod_code": "GY51H47350",
+    "prod_name": "Lenovo Legion M300s RGB Gaming Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 71.00,
+    "stock_qty": 10,
+    "spec_1": "Legion Series",
+    "spec_2": "Black"
+  },
+  {
+    "prod_code": "GY51H47351",
+    "prod_name": "Lenovo Legion M300s RGB Gaming Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 71.00,
+    "stock_qty": 10,
+    "spec_1": "Legion Series",
+    "spec_2": "Glacier White"
+  },
+  {
+    "prod_code": "GY50X88832/TN",
+    "prod_name": "Lenovo 600 Bluetooth Silent Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 60.00,
+    "stock_qty": 10,
+    "spec_1": "Bluetooth Connect",
+    "spec_2": "Silent Click"
+  },
+  {
+    "prod_code": "GY41N91869",
+    "prod_name": "Lenovo Legion K310 RGB Gaming Keyboard",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 99.00,
+    "stock_qty": 10,
+    "spec_1": "French Layout",
+    "spec_2": "RGB Gaming"
+  },
+  {
+    "prod_code": "GY51P83012/TN",
+    "prod_name": "Lenovo Legion M410 Wireless RGB Gaming Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 110.00,
+    "stock_qty": 10,
+    "spec_1": "Wireless RGB",
+    "spec_2": "Legion Engine"
+  },
+  {
+    "prod_code": "GY51C96033/TN",
+    "prod_name": "Lenovo Legion M600 Wireless Gaming Mouse",
+    "cat_code": "MKB",
+    "cat_name": "Mouse & Keyboard",
+    "price": 148.00,
+    "stock_qty": 10,
+    "spec_1": "Premium Wireless",
+    "spec_2": "Stingray Edition"
+  },
+  {
+    "prod_code": "GXH1C97872/TN",
+    "prod_name": "Lenovo IdeaPad Gaming Cloth Mouse Pad L",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 35.00,
+    "stock_qty": 10,
+    "spec_1": "Size Large",
+    "spec_2": "Cloth Surface"
+  },
+  {
+    "prod_code": "GXD1P46879/TN",
+    "prod_name": "Lenovo H110 Gaming Headset",
+    "cat_code": "AV",
+    "cat_name": "Audio & Video",
+    "price": 96.00,
+    "stock_qty": 10,
+    "spec_1": "Over-Ear Gaming",
+    "spec_2": "Wired Mic"
+  },
+  {
+    "prod_code": "GXD1E71385/TN",
+    "prod_name": "Lenovo 110 Stereo USB Headset",
+    "cat_code": "AV",
+    "cat_name": "Audio & Video",
+    "price": 110.00,
+    "stock_qty": 10,
+    "spec_1": "Stereo USB Connection",
+    "spec_2": "Retail Packaging"
+  },
+  {
+    "prod_code": "GXD0T69863/TN",
+    "prod_name": "Legion H300 Stereo Gaming Headset",
+    "cat_code": "AV",
+    "cat_name": "Audio & Video",
+    "price": 155.00,
+    "stock_qty": 10,
+    "spec_1": "Legion Series",
+    "spec_2": "Stereo Sound"
+  },
+  {
+    "prod_code": "GXD0T69864/TN",
+    "prod_name": "Legion H500 Pro 7.1 Surround Sound Gaming Headset",
+    "cat_code": "AV",
+    "cat_name": "Audio & Video",
+    "price": 260.00,
+    "stock_qty": 10,
+    "spec_1": "7.1 Pro Surround",
+    "spec_2": "USB/3.5mm Jack"
+  },
+  {
+    "prod_code": "G0A3LG2WWW/TN",
+    "prod_name": "Lenovo Go USB-C Laptop Power Bank",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 340.00,
+    "stock_qty": 10,
+    "spec_1": "20000 mAh",
+    "spec_2": "High Output Type-C"
+  },
+  {
+    "prod_code": "G0A3LG1WWW/TN",
+    "prod_name": "Lenovo Go Wireless Mobile Power Bank",
+    "cat_code": "ACC",
+    "cat_name": "Accessories",
+    "price": 236.00,
+    "stock_qty": 10,
+    "spec_1": "Qi Wireless Charging",
+    "spec_2": "Mobile Form Factor"
+  }
+]
